@@ -18,6 +18,8 @@ type HeroSplitProps = {
   align?: "start" | "center";
   className?: string;
   /** Placeholder para la foto si no existe aún. */
+  /** Placeholder para la foto si no existe aún. */
+  imagePlaceholderLabel?: string;
   /** Alineación del foco de la imagen (ej: object-right) */
   imagePosition?: string;
 };
