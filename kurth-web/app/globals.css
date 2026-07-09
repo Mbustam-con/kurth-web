@@ -1,0 +1,513 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #ffffff;
+  --color-bg-alt: #f4f8f8;
+  --color-bg-warm: #eef8fb;
+  --color-surface-light: #eef2f7;
+  --color-brand-deep: #083f62;
+  --color-brand: #1687a7;
+  --color-brand-bright: #0bb8b8;
+  --color-brand-soft: #dff5fa;
+  --color-accent: #c9a24b;
+  --color-accent-soft: #f3e8cc;
+  --color-navy: #060c14;
+  --color-navy-soft: #0a1520;
+  --color-ink: #14242b;
+  --color-muted: #5c6b72;
+  --color-ok: #2e8b6f;
+  --color-line: #e6ecec;
+
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 59, 76, 0.06), 0 1px 1px rgba(15, 59, 76, 0.04);
+  --shadow: 0 6px 24px -8px rgba(15, 59, 76, 0.12), 0 2px 6px rgba(15, 59, 76, 0.05);
+  --shadow-lg: 0 24px 60px -20px rgba(15, 59, 76, 0.22), 0 8px 24px -12px rgba(15, 59, 76, 0.12);
+  --shadow-accent: 0 12px 30px -10px rgba(11, 184, 184, 0.42);
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+:root {
+  --bg: #ffffff;
+  --bg-alt: #f4f8f8;
+  --bg-warm: #eef8fb;
+  --surface-light: #eef2f7;
+  --brand-deep: #083f62;
+  --brand: #1687a7;
+  --brand-bright: #0bb8b8;
+  --brand-soft: #dff5fa;
+  --accent: #c9a24b;
+  --accent-soft: #f3e8cc;
+  --navy: #060c14;
+  --navy-soft: #0a1520;
+  --ink: #14242b;
+  --muted: #5c6b72;
+  --ok: #2e8b6f;
+  --line: #e6ecec;
+  --container: 1120px;
+  --container-narrow: 720px;
+  --gutter: clamp(20px, 5vw, 40px);
+
+  --step--1: clamp(0.83rem, 0.78rem + 0.2vw, 0.94rem);
+  --step-0: clamp(1rem, 0.95rem + 0.3vw, 1.13rem);
+  --step-1: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+  --step-2: clamp(1.55rem, 1.3rem + 1.2vw, 2.1rem);
+  --step-3: clamp(1.95rem, 1.55rem + 2vw, 3rem);
+  --step-4: clamp(2.45rem, 1.8rem + 3.2vw, 4.2rem);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(47, 159, 189, 0.08), transparent 30vw),
+    linear-gradient(180deg, #ffffff 0%, #fbfdfe 36%, #ffffff 100%);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body::selection {
+  background: var(--brand-soft);
+  color: var(--brand-deep);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+  max-width: 66ch;
+}
+
+@layer utilities {
+  .container-px {
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+  .container-max {
+    max-width: var(--container);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .container-narrow {
+    max-width: var(--container-narrow);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .section-py {
+    padding-top: clamp(56px, 9vw, 128px);
+    padding-bottom: clamp(56px, 9vw, 128px);
+  }
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: var(--step--1);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--brand);
+  }
+  .text-display {
+    font-size: var(--step-4);
+    line-height: 1.05;
+  }
+  .text-h2 {
+    font-size: var(--step-3);
+  }
+  .text-h3 {
+    font-size: var(--step-2);
+  }
+  .text-h4 {
+    font-size: var(--step-1);
+  }
+  .text-body {
+    font-size: var(--step-0);
+  }
+  .text-small {
+    font-size: var(--step--1);
+  }
+  .bg-brand-deep {
+    background-color: var(--brand-deep);
+  }
+  .bg-brand-bright {
+    background-color: var(--brand-bright);
+  }
+  .bg-bg-alt {
+    background-color: var(--bg-alt);
+  }
+  .bg-bg-warm {
+    background-color: var(--bg-warm);
+  }
+  .bg-surface-light {
+    background-color: var(--surface-light);
+  }
+  .bg-navy {
+    background-color: var(--navy);
+  }
+  .bg-navy-soft {
+    background-color: var(--navy-soft);
+  }
+  .bg-brand-soft {
+    background-color: var(--brand-soft);
+  }
+  .bg-accent {
+    background-color: var(--accent);
+  }
+  .bg-accent-soft {
+    background-color: var(--accent-soft);
+  }
+  .bg-brand-bright {
+    background-color: var(--brand-bright);
+  }
+  .text-navy {
+    color: var(--navy);
+  }
+  .text-white-55 {
+    color: rgba(255, 255, 255, 0.55);
+  }
+  .text-white-70 {
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .border-navy {
+    border-color: var(--navy);
+  }
+  .text-brand-deep {
+    color: var(--brand-deep);
+  }
+  .text-brand {
+    color: var(--brand);
+  }
+  .text-brand-bright {
+    color: var(--brand-bright);
+  }
+  .text-accent {
+    color: var(--accent);
+  }
+  .text-muted {
+    color: var(--muted);
+  }
+  .text-ink {
+    color: var(--ink);
+  }
+  .border-line {
+    border-color: var(--line);
+  }
+  .border-brand-bright {
+    border-color: var(--brand-bright);
+  }
+  .accent-brand-bright {
+    accent-color: var(--brand-bright);
+  }
+  .shadow-sm {
+    box-shadow: var(--shadow-sm);
+  }
+  .shadow {
+    box-shadow: var(--shadow);
+  }
+  .shadow-lg {
+    box-shadow: var(--shadow-lg);
+  }
+  .shadow-accent {
+    box-shadow: var(--shadow-accent);
+  }
+  .rounded-sm {
+    border-radius: var(--radius-sm);
+  }
+  .rounded {
+    border-radius: var(--radius);
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-pill {
+    border-radius: var(--radius-pill);
+  }
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .stat-counter {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Hero photo overlay (DENTORA-style) — left-to-right fade for text legibility */
+  .hero-photo-overlay {
+    background: linear-gradient(
+      to right,
+      rgba(6, 12, 20, 0.95) 0%,
+      rgba(6, 12, 20, 0.80) 38%,
+      rgba(6, 12, 20, 0.45) 65%,
+      rgba(6, 12, 20, 0.15) 100%
+    );
+  }
+  /* Hero warm overlay (odontopediatría) — soft brand-soft + ink for legibility */
+  .hero-warm-overlay {
+    background: linear-gradient(
+      to right,
+      rgba(238, 248, 251, 0.92) 0%,
+      rgba(238, 248, 251, 0.78) 38%,
+      rgba(238, 248, 251, 0.45) 65%,
+      rgba(238, 248, 251, 0.15) 100%
+    );
+  }
+  /* Bottom fade into the next section (works on both dark and warm) */
+  .hero-fade-bottom-dark {
+    background: linear-gradient(to top, var(--navy) 0%, transparent 22%);
+  }
+  .hero-fade-bottom-warm {
+    background: linear-gradient(to top, var(--bg-warm) 0%, transparent 22%);
+  }
+  /* No-photo hero background — navy + soft radial teal glow */
+  .hero-glow-dark {
+    background:
+      radial-gradient(circle at 28% 22%, rgba(11, 184, 184, 0.22), transparent 55vw),
+      radial-gradient(circle at 78% 78%, rgba(22, 135, 167, 0.18), transparent 50vw),
+      var(--navy);
+  }
+  /* No-photo hero background — warm ambient brand-soft */
+  .hero-glow-warm {
+    background:
+      radial-gradient(circle at 28% 22%, rgba(11, 184, 184, 0.12), transparent 55vw),
+      radial-gradient(circle at 78% 80%, rgba(201, 162, 75, 0.10), transparent 50vw),
+      linear-gradient(180deg, var(--bg-warm) 0%, #ffffff 100%);
+  }
+
+  /* === CTA pill system (AA-compliant) ===
+     Primary = teal #0BB8B8 with navy text #060C14 → ~7.6:1 (passes AA).
+     All teal CTAs use text-navy. White-on-teal fails (~2.4:1) and is forbidden.
+  */
+  .btn-primary-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    white-space: nowrap;
+    background-color: var(--brand-bright);
+    color: var(--navy);
+    border-radius: var(--radius-pill);
+    padding: 0.85rem 1.75rem;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    min-height: 52px;
+    box-shadow: var(--shadow-accent);
+    transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), background-color 0.2s var(--ease);
+  }
+  .btn-primary-pill:hover {
+    transform: translateY(-2px);
+    background-color: #0ad0d0;
+  }
+  .btn-primary-pill:active {
+    transform: scale(0.98);
+  }
+  .btn-primary-pill:focus-visible {
+    outline: none;
+    box-shadow: var(--shadow-accent), 0 0 0 3px rgba(11, 184, 184, 0.35);
+  }
+  /* On teal final-CTA section: teal bg + ghost-on-teal button with white text
+     (white-on-teal here is fine because text is bold/large display H2, not body —
+     and the button replaces primary since primary would vanish on the teal bg). */
+  .btn-on-primary-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    white-space: nowrap;
+    background-color: var(--navy);
+    color: #ffffff;
+    border-radius: var(--radius-pill);
+    padding: 0.85rem 1.75rem;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    min-height: 52px;
+    transition: transform 0.2s var(--ease), background-color 0.2s var(--ease);
+  }
+  .btn-on-primary-pill:hover {
+    transform: translateY(-2px);
+    background-color: #0d1622;
+  }
+  /* Ghost on dark/photo — for WhatsApp/phone over hero/Process/Footer */
+  .btn-ghost-on-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    white-space: nowrap;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-pill);
+    padding: 0.85rem 1.5rem;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    min-height: 52px;
+    transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease);
+  }
+  .btn-ghost-on-dark:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    border-color: rgba(255, 255, 255, 0.55);
+  }
+  /* Outline-on-light (secondary/WhatsApp on light sections) — teal outline + navy text */
+  .btn-outline-teal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    white-space: nowrap;
+    background-color: transparent;
+    color: var(--navy);
+    border: 1.5px solid var(--brand-bright);
+    border-radius: var(--radius-pill);
+    padding: 0.85rem 1.5rem;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    min-height: 52px;
+    transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease);
+  }
+  .btn-outline-teal:hover {
+    background-color: var(--brand-soft);
+  }
+
+  /* Tag pills row (service tags over hero) */
+  .hero-tag-pill {
+    display: inline-flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.65);
+    border-radius: var(--radius-pill);
+    padding: 0.5rem 1rem;
+    font-size: var(--step--1);
+    font-weight: 500;
+  }
+  .safe-padding {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes underline-draw {
+  from {
+    stroke-dashoffset: 100%;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.reveal {
+  opacity: 0;
+}
+
+.reveal.revealed {
+  animation: fade-up 0.52s var(--ease) forwards;
+}
+
+.hero-stagger > * {
+  opacity: 0;
+  animation: fade-up 0.6s var(--ease) forwards;
+}
+.hero-stagger > *:nth-child(1) { animation-delay: 0ms; }
+.hero-stagger > *:nth-child(2) { animation-delay: 80ms; }
+.hero-stagger > *:nth-child(3) { animation-delay: 160ms; }
+.hero-stagger > *:nth-child(4) { animation-delay: 240ms; }
+.hero-stagger > *:nth-child(5) { animation-delay: 320ms; }
+.hero-stagger > *:nth-child(6) { animation-delay: 400ms; }
+
+.underline-draw path {
+  stroke-dasharray: 100%;
+  stroke-dashoffset: 100%;
+  animation: underline-draw 1.4s var(--ease-soft) 0.6s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .hero-stagger > * {
+    opacity: 1;
+    animation: none;
+  }
+  .underline-draw path {
+    stroke-dashoffset: 0;
+    animation: none;
+  }
+  /* StatCounter: render the final value immediately, no rAF animation */
+  .stat-counter {
+    animation: none !important;
+    transition: none !important;
+  }
+  /* CTA pills: keep hover/active states usable but instant */
+  .btn-primary-pill,
+  .btn-on-primary-pill,
+  .btn-ghost-on-dark,
+  .btn-outline-teal {
+    transition-duration: 0.01ms !important;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
