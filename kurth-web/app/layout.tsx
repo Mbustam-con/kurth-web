@@ -7,6 +7,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer, WhatsAppButton } from "@/components/layout/Footer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { ConsentProvider } from "@/lib/consent";
+import { Analytics } from "@vercel/analytics/react";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <WhatsAppButton />
           <CookieBanner />
         </ConsentProvider>
+        <Analytics />
       </body>
     </html>
   );
