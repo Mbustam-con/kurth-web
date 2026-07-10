@@ -6,7 +6,7 @@ export const home = {
     h1: "Más de 35 años cuidando las sonrisas de Vitacura.",
     h1Highlight: "sonrisas",
     sub: "Todas las especialidades en un solo lugar, con un equipo de 13 especialistas que conoce a tu familia por su nombre. De los primeros dientes de tus hijos a tu nueva sonrisa.",
-    whatsappMsg: "Hola, vengo del sitio web. Quiero información para agendar una hora.",
+    whatsappMsg: "Hola, me gustaría información para agendar una hora de evaluación.",
     // Tag pills sobre el hero (nombres de especialidades). El componente itera este array.
     tagPills: [
       "Ortodoncia e Invisalign",
@@ -20,7 +20,7 @@ export const home = {
   // Stats row DENTORA-style: solo datos VERIFICADOS de content/site.ts (35 / 3.000 / 5,0 / 243).
   stats: {
     eyebrow: "EN CIFRAS",
-    introLabel: "Tres generaciones de familias confían en Kurth.",
+    introLabel: "Tres generaciones de familias confían en Clínica Kurth.",
     items: [
       { value: "+35", label: "Años de trayectoria" },
       { value: "+3.000", label: "Pacientes atendidos" },
@@ -61,19 +61,19 @@ export const home = {
     steps: [
       { titulo: "Escríbenos o déjanos tus datos", texto: "WhatsApp directo o el formulario de abajo. Tú eliges cuándo." },
       { titulo: "Te contactamos y coordinamos tu hora", texto: "Dentro del horario de atención coordinamos una hora que te acomode." },
-      { titulo: "Llegas, te evaluamos y te explicamos todo con calma", texto: "Sin apuro. Sin vender. Solo lo que necesitas, explicado." },
+      { titulo: "Llegas, te evaluamos y te explicamos todo con calma", texto: "Te evaluamos con calma y te explicamos solo lo que necesitas — la decisión es tuya." },
     ],
   },
   conversion: {
     eyebrow: "AGENDA TU HORA",
     h2: "Agenda tu hora.",
     sub: "Déjanos tus datos y te contactamos dentro del horario de atención para coordinar tu hora.",
-    whatsappMsg: "Hola, vengo del sitio web. Quiero información para agendar una hora.",
+    whatsappMsg: "Hola, me gustaría información para agendar una hora de evaluación.",
   },
   // Photo CTA banner DENTORA-style — entre el bloque de conversión y la ubicación.
   photoCta: {
     alt: "Paciente en tratamiento de ortodoncia en la Clínica Kurth",
-    h2: "¿Lista/o para tu mejor sonrisa?",
+    h2: "Tu mejor sonrisa te está esperando.",
     sub: "Coordinamos tu hora dentro del horario de atención y te explicamos todo con calma.",
   },
   // Final CTA — section teal sólido. Trust line SOLO con claims reales (sin inventar).
@@ -82,6 +82,6 @@ export const home = {
     h2: "Tu sonrisa más sana empieza hoy.",
     sub: "Pide tu primera consulta en menos de 2 minutos. Te contactamos dentro del horario de atención.",
     trustLine: ["5,0★ en Google", "+35 años en Vitacura", "Todas las edades"],
-    whatsappMsg: "Hola, vengo del sitio web. Quiero información para agendar una hora.",
+    whatsappMsg: "Hola, me gustaría información para agendar una hora de evaluación.",
   },
 };

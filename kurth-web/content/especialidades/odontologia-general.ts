@@ -18,7 +18,7 @@ export const especialidad: Especialidad = {
   queTratamos: [
     { titulo: "Controles y limpieza", texto: "Revisión periódica y profilaxis profesional para mantener tu boca sana sin sorpresas.", icon: "smile" },
     { titulo: "Caries", texto: "Detectamos temprano y reparamos con materiales estéticos, mínimo malestar.", icon: "tooth" },
-    { titulo: "Sellantes", texto: "En niños y adolescentes: protegemos los dientes nuevos antes de que se llenen.", icon: "shield-check" },
+    { titulo: "Sellantes", texto: "En niños y adolescentes: protegemos los dientes nuevos antes de que aparezcan las caries.", icon: "shield-check" },
     { titulo: "Diagnóstico y derivación", texto: "Si tu caso necesita especialista, ya está en la misma clínica. No vas y vuelves.", icon: "users" },
   ],
   pasos: [
@@ -32,6 +32,6 @@ export const especialidad: Especialidad = {
     { q: "¿Sienten dolor los pacientes durante las tapaduras?", a: "Usamos anestesia local de excelente calidad para que no sientas molestias. El objetivo es que estés cómodo de principio a fin." },
     { q: "¿Qué incluye una primera evaluación general?", a: "Revisaremos diente por diente, el estado de tus encías, tomaremos radiografías si hace tiempo no te tomas, y te entregaremos un plan de tratamiento claro si necesitas arreglos." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre control general.",
-  imagenes: { hero: "/images/esp/odontologia-general.jpg" },
+  whatsappMsg: "Hola, me gustaría agendar un control dental general.",
+  imagenes: { hero: "/images/esp/odontologia-general.png" },
 };

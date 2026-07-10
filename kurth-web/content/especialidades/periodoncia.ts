@@ -12,13 +12,13 @@ export const especialidad: Especialidad = {
   hero: {
     eyebrow: "PERIODONCIA · VITACURA",
     h1: "Detectar las encías a tiempo salva tus dientes.",
-    sub: "Sangrado al cepillar, mal aliento o movilidad no son normales y no se arreglan solos. La buena noticia: si actuamos temprano, recuperas todo.",
+    sub: "Sangrado al cepillar, mal aliento o movilidad no son normales y no se arreglan solos. La buena noticia: si actuamos temprano, conservas tus dientes.",
   },
   tarjetaInicio: { beneficio: "Encías sanas hoy evitan perder dientes mañana.", icon: "shield-check" },
   queTratamos: [
     { titulo: "Gingivitis", texto: "Sangrado y enrojecimiento. La fase reversible: aquí estamos a tiempo.", icon: "smile" },
-    { titulo: "Periodontitis", texto: "Infección que ya alcanza el hueso. Detenerla a tiempo es lo que distingue de perder dientes.", icon: "tooth" },
-    { titulo: "Movilidad y sangrado", texto: "Dientes que se mueven y sangrado al comer: focos a detectar antes de complicar.", icon: "shield-check" },
+    { titulo: "Periodontitis", texto: "Infección que ya alcanza el hueso. Detenerla a tiempo es la diferencia entre conservar o perder tus dientes.", icon: "tooth" },
+    { titulo: "Movilidad y sangrado", texto: "Dientes que se mueven y sangrado al comer: señales que conviene tratar antes de que se compliquen.", icon: "shield-check" },
     { titulo: "Raspaje y mantención", texto: "Limpieza más profunda para estabilizar y un plan de control sencillo.", icon: "check" },
   ],
   pasos: [
@@ -32,6 +32,6 @@ export const especialidad: Especialidad = {
     { q: "¿Duele el tratamiento de limpieza profunda (raspaje)?", a: "Se realiza con anestesia local para que estés completamente cómodo. Después del procedimiento, es normal sentir un poco de sensibilidad temporal." },
     { q: "¿Qué evaluamos en la primera cita?", a: "Haremos un sondaje periodontal (medimos el espacio entre la encía y el diente) y revisaremos radiografías para determinar el nivel de hueso y diseñar tu plan." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre periodoncia.",
-  imagenes: { hero: "/images/esp/periodoncia.jpg" },
+  whatsappMsg: "Hola, me gustaría agendar una evaluación de periodoncia.",
+  imagenes: { hero: "/images/esp/periodoncia.png" },
 };

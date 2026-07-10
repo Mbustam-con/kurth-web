@@ -38,7 +38,7 @@ export default async function ProfesionalPage({ params }: { params: Promise<{ sl
     breadcrumbSchema([{ name: "Inicio", url: site.url }, { name: "Equipo", url: `${site.url}/equipo` }, { name: p.nombre, url: `${site.url}/equipo/${p.slug}` }]),
   ];
 
-  const whatsappMsg = `Hola, vengo del sitio web. Quiero una hora con ${p.nombreCorto}.`;
+  const whatsappMsg = `Hola, me gustaría agendar una hora con ${p.nombreCorto}.`;
 
   return (
     <>

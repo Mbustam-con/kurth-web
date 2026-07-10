@@ -16,7 +16,7 @@ export const especialidad: Especialidad = {
     badge: "Evaluación con escáner 3D sin costo",
   },
   tarjetaInicio: {
-    beneficio: "Tu sonrisa derecha, discreta y sin que parezca tu vida.",
+    beneficio: "Tu sonrisa derecha, discreta y sin ponerle pausa a tu vida.",
     icon: "aligners",
   },
   esParaTi: [
@@ -49,9 +49,9 @@ export const especialidad: Especialidad = {
     { q: "¿Cuánto tiempo dura el tratamiento?", a: "Los tratamientos con Invisalign suelen ser más rápidos, promediando de 6 a 18 meses según el caso. La ortodoncia tradicional puede extenderse entre 1 y 2 años (tiempos referenciales)." },
     { q: "¿Qué incluye la primera evaluación?", a: "Realizamos un escáner 3D de tu boca sin costo. Verás una simulación de cómo podría quedar tu sonrisa y el especialista te indicará qué tipo de ortodoncia es ideal para ti." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre ortodoncia e Invisalign.",
+  whatsappMsg: "Hola, me gustaría agendar la evaluación con escáner 3D para Invisalign.",
   imagenes: {
-    hero: "/images/kurth-real/invisalign-nuevo.png",
+    hero: "/images/esp/ortodoncia-invisalign.png",
     galeria: ["/imagenes/step1-scan.png", "/imagenes/step-2-aligners.jpg", "/imagenes/step-3-smile.png"],
   },
 };

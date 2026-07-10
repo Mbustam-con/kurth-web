@@ -5,7 +5,7 @@ export const clinica = {
     eyebrow: "LA CLÍNICA · VITACURA",
     h1: "35 años después, seguimos siendo la clínica de tu familia.",
     sub: "De consulta de un dentista a una clínica con 10 especialidades y 13 especialistas, sin perder el trato cercano que nos define.",
-    whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre la clínica.",
+    whatsappMsg: "Hola, estaba revisando su página y me gustaría hacerles una consulta.",
   },
   historia: [
     "La Dra. Isabel Kurth fundó la clínica hace más de 35 años, con una idea simple: tratar al paciente como trataría a alguien de su familia.",

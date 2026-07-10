@@ -3,12 +3,12 @@ export const agenda = {
     eyebrow: "AGENDA TU HORA",
     h1: "Agenda tu hora.",
     sub: "Elige cómo prefieres: escríbenos directo por WhatsApp o déjanos tus datos y te contactamos nosotros.",
-    whatsappMsg: "Hola, vengo del sitio web. Quiero información para agendar una hora.",
+    whatsappMsg: "Hola, me gustaría información para agendar una hora de evaluación.",
   },
   opciones: [
     {
       modo: "WhatsApp",
-      desc: "Respuesta en horario de atención. Te respondemos en directo.",
+      desc: "Respuesta en horario de atención. Te respondemos al momento.",
       ctaWh: "Escríbenos por WhatsApp",
     },
     {
@@ -19,7 +19,7 @@ export const agenda = {
   ],
   queEsperar: {
     eyebrow: "QUÉ ESPERAR",
-    h2: "Sí tuvo que ser simple.",
+    h2: "Agendar tenía que ser simple.",
     steps: [
       { titulo: "Te contactamos", texto: "Dentro del horario de atención te escribimos para coordinar." },
       { titulo: "Coordinamos tu hora", texto: "Encontramos un horario que acomode a tu familia y a tu día." },

@@ -22,10 +22,10 @@ export default function OpinionesPage() {
       <HeroSplit treatment="dark" height="normal" imageAlt="Opiniones de pacientes de la Clínica Kurth">
         <div className="eyebrow text-brand-bright mb-3">OPINIONES</div>
         <h1 className="font-display font-medium text-[clamp(2.2rem,4.5vw,3.6rem)] leading-[1.1] tracking-[-0.02em] max-w-[640px] mb-5">
-          La confianza no se compra.
+          Lo que dicen quienes ya se atienden aquí.
         </h1>
         <p className="font-sans font-light text-[0.95rem] leading-[1.7] max-w-[460px] mb-6 opacity-70">
-          Cientos de pacientes dejan en Google lo que les hicimos sentir. Esta es una selección curada; el resto está en la ficha.
+          Cientos de pacientes dejan en Google lo que les hicimos sentir. Esta es una selección curada; el resto está en nuestro perfil de Google.
         </p>
         <div className="inline-flex items-center gap-3 rounded-pill bg-white/10 border border-white/20 px-4 py-2">
           <Stars count={5} size={18} />
@@ -78,7 +78,7 @@ export default function OpinionesPage() {
           <p className="mt-4 text-body text-white/80">Agenda con calma. Muchas reseñas empezaron igual que tú.</p>
           <div className="mt-8 inline-flex">
             <CTADual
-              whatsappMsg="Hola, vengo del sitio web. Quiero información para agendar una hora."
+              whatsappMsg="Hola, me gustaría información para agendar una hora de evaluación."
               page="/opiniones"
               location="bloque-final"
               align="center"

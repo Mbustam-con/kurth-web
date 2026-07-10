@@ -17,9 +17,9 @@ export const especialidad: Especialidad = {
   tarjetaInicio: { beneficio: "Dolor y clics de mandíbula que sí tienen tratamiento.", icon: "info" },
   queTratamos: [
     { titulo: "Bruxismo", texto: "Rechinado nocturno que desgasta dientes y fatiga el músculo. Tratamos causa y consecuencias.", icon: "shield-check" },
-    { titulo: "Dolor y clics", texto: "Articulación témporomandibular inflamada que duele o cruje. Causa y plan son nuestros.", icon: "heart" },
+    { titulo: "Dolor y clics", texto: "Articulación temporomandibular inflamada que duele o cruje. Encontramos la causa y te damos un plan.", icon: "heart" },
     { titulo: "Cefalea y cervical", texto: "Muchos dolores de cabeza recurrentes vienen de la mordida. Lo evaluamos antes de normalizarlos.", icon: "bolt" },
-    { titulo: "Placas de descanso", texto: "Cuando conviene, diseñamos placa a medida; cuando hay que más, plan integral.", icon: "aligners" },
+    { titulo: "Placas de descanso", texto: "Cuando conviene, diseñamos placa a medida; cuando hace falta más, un plan integral.", icon: "aligners" },
   ],
   pasos: [
     { titulo: "Diagnóstico", texto: "Palpamos músculos, evaluamos mordida y articulación. Muchas veces basta con registros simples para entender." },
@@ -32,6 +32,6 @@ export const especialidad: Especialidad = {
     { q: "¿El uso de plano de relajación elimina el bruxismo?", a: "El plano no cura el hábito, pero es fundamental para proteger tus dientes del desgaste y para relajar la musculatura, disminuyendo los dolores." },
     { q: "¿Qué hacemos en la primera evaluación de TTM?", a: "Evaluaremos tu musculatura facial, cuello, la articulación de la mandíbula y signos de desgaste dental para encontrar la causa del problema y trazar un plan." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre trastornos de mandíbula y bruxismo.",
-  imagenes: { hero: "/images/esp/trastornos-temporomandibulares.jpg" },
+  whatsappMsg: "Hola, me gustaría agendar una evaluación por bruxismo / dolor mandibular.",
+  imagenes: { hero: "/images/esp/trastornos-temporomandibulares.png" },
 };

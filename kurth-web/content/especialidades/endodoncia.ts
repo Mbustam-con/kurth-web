@@ -19,7 +19,7 @@ export const especialidad: Especialidad = {
     { titulo: "Diente con caries profunda", texto: "Cuando la caries llegó al nervio, la endodoncia es la alternativa a la extracción.", icon: "tooth" },
     { titulo: "Dolor espontáneo", texto: "Dolor que aparece solo o empeora de noche: señal de nervio comprometido.", icon: "bolt" },
     { titulo: "Trauma y fractura", texto: "Diente golpeado o fracturado: muchas veces es recuperable con tratamiento y corona.", icon: "shield-check" },
-    { titulo: "Retratamiento", texto: "Si una endodoncia anterior pasó algo, evaluamos cuándo rehacer y cuándo otra vía.", icon: "check" },
+    { titulo: "Retratamiento", texto: "Si una endodoncia anterior falló, evaluamos cuándo rehacer y cuándo otra vía.", icon: "check" },
   ],
   pasos: [
     { titulo: "Diagnóstico", texto: "Radiografía y pruebas con frío/calor para confirmar si la endodoncia es necesaria o si hay otra vía." },
@@ -32,6 +32,6 @@ export const especialidad: Especialidad = {
     { q: "¿Cuántas sesiones toma terminarlo?", a: "En muchos casos se puede resolver en una sola sesión de 1 a 2 horas. Si el diente tiene una infección mayor, podríamos requerir una segunda cita (tiempos referenciales)." },
     { q: "¿Qué pasa en la cita de evaluación?", a: "Haremos pruebas térmicas y radiográficas para confirmar si el nervio está comprometido. Si es así, te explicaremos el procedimiento antes de comenzar." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre endodoncia.",
-  imagenes: { hero: "/images/esp/endodoncia.jpg" },
+  whatsappMsg: "Hola, necesito consultar por un tratamiento de endodoncia.",
+  imagenes: { hero: "/images/esp/endodoncia.png" },
 };

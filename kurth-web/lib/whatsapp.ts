@@ -9,4 +9,4 @@ export function whatsappHref(message: string): string {
 
 // Mensajes por defecto (cada página override desde content.whatsappMsg).
 export const defaultWhatsappMessage =
-  "Hola, vengo del sitio web. Quiero información para agendar una hora.";
+  "Hola, me gustaría información para agendar una hora de evaluación.";

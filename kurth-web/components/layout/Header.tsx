@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { motion } from "motion/react";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -91,13 +92,31 @@ export function Header({ mode }: { mode?: HeaderMode } = {}) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`px-3 py-2 rounded text-body transition-colors ${
+                  className={`relative inline-flex items-center px-3 py-2 rounded text-body transition-colors after:hidden before:hidden after:content-none before:content-none ${
                     overHeroDark
                       ? "text-white/75 hover:bg-white/10 hover:text-white"
                       : "text-ink hover:bg-brand-soft hover:text-brand-deep"
-                  } ${pathname === item.href ? (overHeroDark ? "text-white font-semibold" : "text-brand-deep font-semibold") : ""}`}
+                  } ${pathname === item.href ? (overHeroDark ? "text-white font-medium" : "text-brand-deep font-medium") : ""}`}
+                  style={{ listStyleType: "none", outline: "none", boxShadow: "none", textDecoration: "none" }}
                 >
                   {item.label}
+                  {pathname === item.href && (
+                    <motion.div
+                      layoutId="nav-indicator"
+                      className="absolute -bottom-1 left-1 right-1"
+                      transition={{ type: "spring", stiffness: 400, damping: 35 }}
+                    >
+                      <svg
+                        className="w-full underline-draw"
+                        viewBox="0 0 200 12"
+                        preserveAspectRatio="none"
+                        aria-hidden
+                        style={{ height: "6px", overflow: "visible" }}
+                      >
+                        <path d="M2 9 Q 50 2, 100 6 T 198 4" stroke={overHeroDark ? "white" : "var(--accent)"} strokeWidth="2.5" vectorEffect="non-scaling-stroke" fill="none" strokeLinecap="round" />
+                      </svg>
+                    </motion.div>
+                  )}
                 </Link>
               )
             )}

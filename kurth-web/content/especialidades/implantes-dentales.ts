@@ -15,7 +15,7 @@ export const especialidad: Especialidad = {
     sub: "Implantes dentales planificados digitalmente por especialistas, en la clínica que lleva más de 35 años cuidando a las familias de Vitacura.",
   },
   tarjetaInicio: {
-    beneficio: "Dientes fijos que recuperan tu sonrisa para siempre.",
+    beneficio: "Dientes fijos que se sienten y funcionan como tuyos.",
     icon: "tooth",
   },
   esParaTi: [
@@ -34,7 +34,7 @@ export const especialidad: Especialidad = {
     { titulo: "Todo en una clínica", texto: "Cirugía e implantología, rehabilitación y periodoncia en el mismo equipo: el implante no es solo ponerlo, es todo lo que viene después." },
     { titulo: "+35 años de trayectoria", texto: "Casos de alta complejidad resueltos por especialistas que se conocen y trabajan coordinados." },
     { titulo: "Planificación digital", texto: "Ves tu resultado esperado antes de la cirugía. Sin sorpresas." },
-    { titulo: "Control a largo plazo", texto: "El implante se cuida. Te acompañamos en la mantención para que te dure toda la vida." },
+    { titulo: "Control a largo plazo", texto: "El implante se cuida. Te acompañamos en la mantención para que te acompañe por décadas." },
   ],
   especialistas: ["juan-jose-palma", "christopher-fleet", "manuel-concha"],
   financiamiento: {
@@ -48,6 +48,6 @@ export const especialidad: Especialidad = {
     { q: "¿Cuánto tarda todo el proceso?", a: "Tras la instalación del implante, necesitamos esperar que el hueso cicatrice alrededor del titanio (oseointegración), lo cual suele tomar de 3 a 6 meses. Luego se coloca la corona definitiva (tiempo referencial)." },
     { q: "¿Qué sucede en la evaluación inicial?", a: "Revisaremos tu escáner 3D para evaluar la cantidad y calidad de tu hueso, lo que nos permite planificar con exactitud el tamaño y la posición del implante." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre implantes dentales.",
-  imagenes: { hero: "/images/esp/implantes-dentales.jpg", galeria: undefined },
+  whatsappMsg: "Hola, me gustaría consultar por una evaluación para implantes dentales.",
+  imagenes: { hero: "/images/esp/implantes-dentales.png", galeria: undefined },
 };

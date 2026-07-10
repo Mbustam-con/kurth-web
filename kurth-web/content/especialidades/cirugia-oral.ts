@@ -17,13 +17,13 @@ export const especialidad: Especialidad = {
   tarjetaInicio: { beneficio: "Extracciones complejas con un cirujano, no con apuro.", icon: "tooth" },
   queTratamos: [
     { titulo: "Muelas del juicio", texto: "Retención ósea, daño al segundo molar, infección: cuando conviene sacarlas, mejor con un cirujano.", icon: "tooth" },
-    { titulo: "Extracciones complejas", texto: "Raíces quebradas, posición difícil, sistema muscular cercano. Aquí no se apura.", icon: "shield-check" },
+    { titulo: "Extracciones complejas", texto: "Raíces quebradas, posición difícil o cercanía a estructuras delicadas. Aquí no se apura.", icon: "shield-check" },
     { titulo: "Biopsias de encía y mucosa", texto: "Lesiones en la boca que merecen estudio: protocolo claro, paciente informado.", icon: "info" },
     { titulo: "Cirugía preprotésica", texto: "Preparar para implante o prótesis cuando falta encía o hueso.", icon: "aligners" },
   ],
   pasos: [
-    { titulo: "Evaluación y radiografía", texto: "Vemos las imágenes, evaluamos dificultad y riesgos. Te explicamos todo lo que esperas." },
-    { titulo: "Cirugía", texto: "Con anestesia local (sedación cuando amerita). Tiempo adecuado, no más corto que seguro." },
+    { titulo: "Evaluación y radiografía", texto: "Vemos las imágenes, evaluamos dificultad y riesgos. Te explicamos todo lo que te espera." },
+    { titulo: "Cirugía", texto: "Con anestesia local (sedación cuando amerita). Nos tomamos el tiempo necesario: seguro antes que rápido." },
     { titulo: "Postoperatorio", texto: "Te damos instrucciones claras y una línea de contacto. Controlamos al día siguiente." },
   ],
   especialistas: ["alfredo-noguera", "juan-jose-palma"],
@@ -32,6 +32,6 @@ export const especialidad: Especialidad = {
     { q: "¿Cuánto dura el procedimiento?", a: "Depende del caso. Una extracción simple puede tomar 20 a 30 minutos, mientras que la extracción de muelas del juicio o cirugías complejas puede requerir entre 45 minutos y una hora (tiempos referenciales)." },
     { q: "¿Qué hacemos en la primera cita?", a: "Revisaremos tu historial, tomaremos o evaluaremos radiografías (y escáner si es necesario) para entender la posición exacta de las piezas. Con eso, planificaremos tu cirugía de forma segura." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre cirugía oral.",
-  imagenes: { hero: "/images/esp/cirugia-oral.jpg" },
+  whatsappMsg: "Hola, me gustaría consultar por una evaluación para cirugía oral / extracción.",
+  imagenes: { hero: "/images/esp/cirugia-oral.png" },
 };

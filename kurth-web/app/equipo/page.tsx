@@ -44,7 +44,7 @@ export default function EquipoHubPage() {
           <div className="mt-8 inline-flex">
             <div className="inline-flex">
               <CTADual
-                whatsappMsg="Hola, vengo del sitio web. Quiero una hora con uno de los especialistas del equipo."
+                whatsappMsg="Hola, me gustaría agendar una evaluación con uno de sus especialistas."
                 page="/equipo"
                 location="bloque-final"
                 align="center"

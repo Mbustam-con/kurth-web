@@ -37,13 +37,13 @@ export const especialidad: Especialidad = {
   financiamiento: {
     mensaje: "Caso complejo significa plan por fases. Lo conversamos claro, con prioridades y opciones de pago.",
     chips: ["Evaluación", "Plan por fases", "Cuotas"],
-    microcopy: "Una rehabilitación no se presupuesta en WhatsApp. La evaluación nos define tiempos, prioridades y valor real.",
+    microcopy: "Un caso complejo merece un valor serio: en la evaluación defines prioridades, fases y presupuesto real.",
   },
   faq: [
     { q: "¿Es doloroso un tratamiento de rehabilitación?", a: "Todos los procedimientos se hacen con anestesia y cuidando tu comodidad. Si hay sensibilidad post-atención, se maneja de forma sencilla con indicaciones claras." },
     { q: "¿Cuánto toma rehabilitar un caso complejo?", a: "Al ser tratamientos integrales, se dividen en fases que pueden ir desde algunas semanas hasta varios meses si incluyen implantes y ortodoncia previa (tiempos referenciales)." },
     { q: "¿En qué consiste la primera evaluación?", a: "Tomaremos fotos, revisaremos tu mordida, el estado de tus dientes actuales y cómo funciona tu articulación para diseñar un plan predecible y completo." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre rehabilitación oral.",
-  imagenes: { hero: "/images/esp/rehabilitacion-oral.jpg", galeria: undefined },
+  whatsappMsg: "Hola, me gustaría consultar por un tratamiento de rehabilitación oral.",
+  imagenes: { hero: "/images/esp/rehabilitacion-oral.png", galeria: undefined },
 };

@@ -33,6 +33,6 @@ export const especialidad: Especialidad = {
     { q: "¿Qué pasa si mi hijo tiene miedo o ansiedad?", a: "Tenemos paciencia y técnicas de adaptación para que se sientan seguros. Además, para niños muy ansiosos, contamos con sedación con óxido nitroso que los relaja sin dormirlos." },
     { q: "¿Qué hacemos en la primera cita?", a: "Nos tomamos el tiempo de conocer al niño, que explore la silla y los instrumentos jugando. Evaluaremos su boquita y te guiaremos en técnicas de cepillado y alimentación." }
   ],
-  whatsappMsg: "Hola, vengo del sitio web. Quiero información sobre odontopediatría.",
-  imagenes: { hero: "/images/esp/odontopediatria.jpg" },
+  whatsappMsg: "Hola, me gustaría agendar una hora de odontopediatría para mi hijo/a.",
+  imagenes: { hero: "/images/esp/odontopediatria.png" },
 };

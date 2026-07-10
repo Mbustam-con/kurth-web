@@ -46,7 +46,7 @@ export default function EspecialidadesHubPage() {
           <h2 className="font-display text-h2 text-white">¿No estás seguro qué necesitas?</h2>
           <p className="mt-4 text-body text-white/80">Escríbenos. En la evaluación te orientamos hacia la especialidad correcta — sin presión, sin sobrediagnóstico.</p>
           <div className="mt-8 inline-flex">
-            <CTADual whatsappMsg="Hola, vengo del sitio web. No sé qué especialidad necesito, ¿me orientan?" page="/especialidades" location="bloque-final" align="center" variant="onDark" />
+            <CTADual whatsappMsg="Hola, me gustaría agendar una hora, pero no estoy seguro de qué especialidad necesito. ¿Me orientan?" page="/especialidades" location="bloque-final" align="center" variant="onDark" />
           </div>
         </div>
       </Section>
